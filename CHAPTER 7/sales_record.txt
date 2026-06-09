@@ -1,0 +1,4 @@
+Daily Sales Record
+------------------
+Total Items: 343
+Total Sales Amount: -1.#R
